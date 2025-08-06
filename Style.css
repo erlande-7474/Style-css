@@ -1,0 +1,99 @@
+/* ---------------------------
+   GLOBAL STYLES
+---------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* ---------------------------
+   HEADER & NAV
+---------------------------- */
+.header {
+  background-color: #333;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* ---------------------------
+   HERO SECTION
+---------------------------- */
+.hero {
+  background-color: #f4f4f4;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+/* ---------------------------
+   MAIN CONTENT (GRID)
+---------------------------- */
+.content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* ---------------------------
+   FOOTER
+---------------------------- */
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+/* ---------------------------
+   RESPONSIVE BREAKPOINTS
+---------------------------- */
+
+/* Tablet: 2-column layout */
+@media (max-width: 992px) {
+  .content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile: 1-column layout and stacked nav */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .navbar ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
